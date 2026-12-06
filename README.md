@@ -19,8 +19,8 @@
 - belongs_to :user
 
 <!--
-usersテーブル|2|
-- posts
-postsテーブル|2|
-- user
+usersテーブル
+|2|- posts
+postsテーブル
+|2|- user
 -->
