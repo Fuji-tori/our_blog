@@ -20,7 +20,7 @@
 
 <!--
 usersテーブル
-|2|- posts
+|2| -posts
 postsテーブル
-|2|- user
+|2| -user
 -->
